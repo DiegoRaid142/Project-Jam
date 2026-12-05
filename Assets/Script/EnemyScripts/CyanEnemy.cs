@@ -54,4 +54,14 @@ public class CyanEnemy : MonoBehaviour
             knockbackTimer = knockbackDuration; // Activa el tiempo de retroceso.
         }
     }
+    
+    public void TakeDamage()
+    {
+        cyanHp -= 1;
+
+        if (cyanHp <= 0)
+        {
+            Destroy(gameObject);
+        }
+    }
 }
