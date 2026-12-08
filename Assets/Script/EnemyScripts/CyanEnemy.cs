@@ -5,6 +5,7 @@ public class CyanEnemy : MonoBehaviour
     public float moveSpeed = 3f; // La variable de la velocidad normal al perseguir al prota
     public float knockbackSpeed = 9.5f; // El valor de cuanto va a salir disparado el espectro al tocar al prota
     public float knockbackDuration = 0.15f; // El tiempo que dura el retroceso antes de que el espectro vuelva a moverse
+    public float health = 3; //Cantidad de vida del enemigo cían
 
     private Transform player; // Guardar la posición del jugador
     private Rigidbody2D rb; // Guardar el Rigidbody2D del enemigo
@@ -51,6 +52,16 @@ public class CyanEnemy : MonoBehaviour
         {
             knockbackDirection = -lastDirection; // Invierte la dirección en la que se estaba moviendo.
             knockbackTimer = knockbackDuration; // Activa el tiempo de retroceso.
+        }
+    }
+    
+    public void TakeDamage()
+    {
+        health -= 1;
+
+        if (health <= 0)
+        {
+            Destroy(gameObject);
         }
     }
 }
