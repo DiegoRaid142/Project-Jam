@@ -139,7 +139,7 @@ public class Player : MonoBehaviour
         IsGrounded = colliderDetected != null;
     }
 
-    void DrawOnGizmosSelected()
+    void OnDrawGizmoSelected()
     {
         Gizmos.color = Color.blue;
         Gizmos.DrawWireCube(
