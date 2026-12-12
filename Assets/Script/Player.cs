@@ -25,6 +25,7 @@ public class Player : MonoBehaviour
     Vector2 Jump;
     float horizontalMove;
     float VerticalMove;
+    int kill;
 
     void Update()
     {

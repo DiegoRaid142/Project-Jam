@@ -8,10 +8,10 @@ public class Enemynormal : MonoBehaviour
 
     Vector3 Move;
     [SerializeField] float speed;
-    bool Horizontalmove;
+    
     void Start()
     {
-        Horizontalmove = true;
+       
         
     }
 
@@ -24,7 +24,7 @@ public class Enemynormal : MonoBehaviour
     void EnemyMovement()
     {
         var Position = Move.x * transform.position;
-       // Position = Horizontalmove;
+     
       
 
         transform.position = Position;
