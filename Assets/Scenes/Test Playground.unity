@@ -1540,6 +1540,63 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBullet
   bulletSpeed: 5
   direction: {x: 0, y: 0}
+--- !u!1001 &2725526567042698216
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.89
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4934859584976367802, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
+      propertyPath: m_Name
+      value: BarreraKills
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
 --- !u!1001 &4440576785185586298
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1673,3 +1730,4 @@ SceneRoots:
   - {fileID: 8901097004347124396}
   - {fileID: 204443015930311994}
   - {fileID: 36497378157564798}
+  - {fileID: 2725526567042698216}
