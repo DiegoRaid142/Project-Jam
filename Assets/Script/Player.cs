@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
-    [Header("Data")]
+    [Header("Movement")]
     [SerializeField] float speed;
     [SerializeField] float Gravity;
     [SerializeField] float JumpForce;
@@ -19,13 +19,18 @@ public class Player : MonoBehaviour
     [SerializeField] InputActionReference moveInput;
     [SerializeField] InputActionReference JumpInput;
     [SerializeField] InputActionReference AttackInput;
+    [Header("Data")]
+    [SerializeField] public float HP;
+    [SerializeField] public int kill;
+   
     float JumpStrengh;
     bool IsGrounded;
     Vector2 velocity;
     Vector2 Jump;
     float horizontalMove;
     float VerticalMove;
-    int kill;
+
+  
 
     void Update()
     {
