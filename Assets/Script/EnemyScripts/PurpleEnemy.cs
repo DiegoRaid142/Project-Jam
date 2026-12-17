@@ -21,6 +21,7 @@ public class PurpleEnemy : MonoBehaviour
 
         shootTimer = shootCooldown;
     }
+    
 
     void Update()
     {
@@ -33,6 +34,11 @@ public class PurpleEnemy : MonoBehaviour
                 Shoot();
                 shootTimer = shootCooldown;
             }
+        }
+        
+        if (health <= 0)
+        {
+            Destroy(gameObject);
         }
     }
 

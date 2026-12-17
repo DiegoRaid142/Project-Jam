@@ -26,6 +26,15 @@ public class CyanEnemy : MonoBehaviour
         }
     }
 
+
+    void Update()
+    {
+        if (health <= 0)
+        {
+            Destroy(gameObject);
+        }
+    }
+
     void FixedUpdate()
     {
         if (player != null) // Evita que el enemigo intente moverse si no encuentra al jugador para que no de errores constantemente
