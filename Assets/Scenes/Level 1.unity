@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 35577179}
   - component: {fileID: 35577178}
   - component: {fileID: 35577177}
+  - component: {fileID: 35577180}
   m_Layer: 0
   m_Name: 0001_0 (8)
   m_TagString: Untagged
@@ -233,6 +234,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &35577180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35577176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc6826adcbed81842a88286bb5153b28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Boss1
 --- !u!1 &53685491
 GameObject:
   m_ObjectHideFlags: 0
@@ -244,6 +257,7 @@ GameObject:
   - component: {fileID: 53685493}
   - component: {fileID: 53685492}
   - component: {fileID: 53685494}
+  - component: {fileID: 53685495}
   m_Layer: 0
   m_Name: Square (3)
   m_TagString: SolidWall
@@ -371,6 +385,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &53685495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 53685491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &122543248
 GameObject:
   m_ObjectHideFlags: 0
@@ -532,6 +558,7 @@ GameObject:
   - component: {fileID: 139363017}
   - component: {fileID: 139363016}
   - component: {fileID: 139363018}
+  - component: {fileID: 139363019}
   m_Layer: 0
   m_Name: Square (11)
   m_TagString: SolidWall
@@ -659,6 +686,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &139363019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 139363015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &183582798
 GameObject:
   m_ObjectHideFlags: 0
@@ -670,6 +709,7 @@ GameObject:
   - component: {fileID: 183582801}
   - component: {fileID: 183582800}
   - component: {fileID: 183582799}
+  - component: {fileID: 183582802}
   m_Layer: 0
   m_Name: Square (14)
   m_TagString: SolidWall
@@ -797,6 +837,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &183582802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 183582798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &345140651
 GameObject:
   m_ObjectHideFlags: 0
@@ -893,7 +945,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66be81ee783d3ac4fb6885f1eb3d76dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyanEnemy
-  moveSpeed: 3
+  moveSpeed: 2
   knockbackSpeed: 9.5
   knockbackDuration: 0.15
   health: 3
@@ -1353,6 +1405,7 @@ GameObject:
   - component: {fileID: 400407391}
   - component: {fileID: 400407390}
   - component: {fileID: 400407392}
+  - component: {fileID: 400407393}
   m_Layer: 0
   m_Name: Square (9)
   m_TagString: SolidWall
@@ -1480,6 +1533,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &400407393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 400407389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &441702403
 GameObject:
   m_ObjectHideFlags: 0
@@ -1767,7 +1832,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66be81ee783d3ac4fb6885f1eb3d76dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyanEnemy
-  moveSpeed: 3
+  moveSpeed: 2
   knockbackSpeed: 9.5
   knockbackDuration: 0.15
   health: 3
@@ -2380,7 +2445,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66be81ee783d3ac4fb6885f1eb3d76dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyanEnemy
-  moveSpeed: 3
+  moveSpeed: 2
   knockbackSpeed: 9.5
   knockbackDuration: 0.15
   health: 3
@@ -2491,6 +2556,7 @@ GameObject:
   - component: {fileID: 617699074}
   - component: {fileID: 617699073}
   - component: {fileID: 617699075}
+  - component: {fileID: 617699076}
   m_Layer: 0
   m_Name: Square (6)
   m_TagString: SolidWall
@@ -2618,6 +2684,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &617699076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 617699072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &650763229
 GameObject:
   m_ObjectHideFlags: 0
@@ -2629,6 +2707,7 @@ GameObject:
   - component: {fileID: 650763232}
   - component: {fileID: 650763231}
   - component: {fileID: 650763230}
+  - component: {fileID: 650763233}
   m_Layer: 0
   m_Name: Square (15)
   m_TagString: SolidWall
@@ -2756,6 +2835,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &650763233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 650763229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &651296137
 GameObject:
   m_ObjectHideFlags: 0
@@ -2767,6 +2858,7 @@ GameObject:
   - component: {fileID: 651296139}
   - component: {fileID: 651296138}
   - component: {fileID: 651296140}
+  - component: {fileID: 651296141}
   m_Layer: 0
   m_Name: Square (8)
   m_TagString: SolidWall
@@ -2894,6 +2986,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &651296141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 651296137}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &664848264
 GameObject:
   m_ObjectHideFlags: 0
@@ -2905,6 +3009,7 @@ GameObject:
   - component: {fileID: 664848266}
   - component: {fileID: 664848265}
   - component: {fileID: 664848267}
+  - component: {fileID: 664848268}
   m_Layer: 0
   m_Name: Square (4)
   m_TagString: SolidWall
@@ -3032,6 +3137,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &664848268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 664848264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &692901577
 GameObject:
   m_ObjectHideFlags: 0
@@ -3224,7 +3341,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66be81ee783d3ac4fb6885f1eb3d76dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyanEnemy
-  moveSpeed: 3
+  moveSpeed: 2
   knockbackSpeed: 9.5
   knockbackDuration: 0.15
   health: 3
@@ -3324,7 +3441,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66be81ee783d3ac4fb6885f1eb3d76dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyanEnemy
-  moveSpeed: 3
+  moveSpeed: 2
   knockbackSpeed: 9.5
   knockbackDuration: 0.15
   health: 3
@@ -3719,6 +3836,7 @@ GameObject:
   - component: {fileID: 916629201}
   - component: {fileID: 916629200}
   - component: {fileID: 916629199}
+  - component: {fileID: 916629202}
   m_Layer: 0
   m_Name: Square (20)
   m_TagString: SolidWall
@@ -3846,6 +3964,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &916629202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 916629198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &918009308
 GameObject:
   m_ObjectHideFlags: 0
@@ -3857,6 +3987,7 @@ GameObject:
   - component: {fileID: 918009310}
   - component: {fileID: 918009309}
   - component: {fileID: 918009311}
+  - component: {fileID: 918009312}
   m_Layer: 0
   m_Name: Square (5)
   m_TagString: SolidWall
@@ -3984,6 +4115,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &918009312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 918009308}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &931612904
 GameObject:
   m_ObjectHideFlags: 0
@@ -3995,6 +4138,7 @@ GameObject:
   - component: {fileID: 931612907}
   - component: {fileID: 931612906}
   - component: {fileID: 931612905}
+  - component: {fileID: 931612908}
   m_Layer: 0
   m_Name: Square (19)
   m_TagString: SolidWall
@@ -4122,6 +4266,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &931612908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 931612904}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1066117811
 GameObject:
   m_ObjectHideFlags: 0
@@ -4230,6 +4386,7 @@ GameObject:
   - component: {fileID: 1072287686}
   - component: {fileID: 1072287685}
   - component: {fileID: 1072287684}
+  - component: {fileID: 1072287687}
   m_Layer: 0
   m_Name: Square (12)
   m_TagString: SolidWall
@@ -4357,6 +4514,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1072287687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1072287683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!4 &1119528896 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1751933096156884581, guid: 6edf74004cb0a444a86fc4ae65305518, type: 3}
@@ -4373,6 +4542,7 @@ GameObject:
   - component: {fileID: 1149792897}
   - component: {fileID: 1149792896}
   - component: {fileID: 1149792898}
+  - component: {fileID: 1149792899}
   m_Layer: 0
   m_Name: Square (7)
   m_TagString: SolidWall
@@ -4500,6 +4670,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &1149792899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1149792895}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1251164535
 GameObject:
   m_ObjectHideFlags: 0
@@ -4511,6 +4693,7 @@ GameObject:
   - component: {fileID: 1251164537}
   - component: {fileID: 1251164536}
   - component: {fileID: 1251164538}
+  - component: {fileID: 1251164539}
   m_Layer: 0
   m_Name: Square (2)
   m_TagString: SolidWall
@@ -4638,6 +4821,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &1251164539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1251164535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1359756089
 GameObject:
   m_ObjectHideFlags: 0
@@ -4698,6 +4893,7 @@ GameObject:
   - component: {fileID: 1369604039}
   - component: {fileID: 1369604038}
   - component: {fileID: 1369604037}
+  - component: {fileID: 1369604040}
   m_Layer: 0
   m_Name: Square (21)
   m_TagString: SolidWall
@@ -4825,6 +5021,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1369604040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1369604036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1400502710
 GameObject:
   m_ObjectHideFlags: 0
@@ -4921,7 +5129,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66be81ee783d3ac4fb6885f1eb3d76dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyanEnemy
-  moveSpeed: 3
+  moveSpeed: 2
   knockbackSpeed: 9.5
   knockbackDuration: 0.15
   health: 3
@@ -5032,6 +5240,7 @@ GameObject:
   - component: {fileID: 1462738707}
   - component: {fileID: 1462738706}
   - component: {fileID: 1462738705}
+  - component: {fileID: 1462738708}
   m_Layer: 0
   m_Name: Square (13)
   m_TagString: SolidWall
@@ -5159,6 +5368,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1462738708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1462738704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1469894855
 GameObject:
   m_ObjectHideFlags: 0
@@ -5430,6 +5651,7 @@ GameObject:
   - component: {fileID: 1555891818}
   - component: {fileID: 1555891817}
   - component: {fileID: 1555891819}
+  - component: {fileID: 1555891820}
   m_Layer: 0
   m_Name: Square (10)
   m_TagString: SolidWall
@@ -5557,6 +5779,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &1555891820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1555891816}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1599191219
 GameObject:
   m_ObjectHideFlags: 0
@@ -5653,7 +5887,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66be81ee783d3ac4fb6885f1eb3d76dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyanEnemy
-  moveSpeed: 3
+  moveSpeed: 2
   knockbackSpeed: 9.5
   knockbackDuration: 0.15
   health: 3
@@ -5764,6 +5998,7 @@ GameObject:
   - component: {fileID: 1636549368}
   - component: {fileID: 1636549367}
   - component: {fileID: 1636549366}
+  - component: {fileID: 1636549369}
   m_Layer: 0
   m_Name: Square (17)
   m_TagString: SolidWall
@@ -5891,6 +6126,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1636549369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1636549365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1675435724
 GameObject:
   m_ObjectHideFlags: 0
@@ -5902,6 +6149,7 @@ GameObject:
   - component: {fileID: 1675435727}
   - component: {fileID: 1675435726}
   - component: {fileID: 1675435725}
+  - component: {fileID: 1675435728}
   m_Layer: 0
   m_Name: Square (16)
   m_TagString: SolidWall
@@ -6029,6 +6277,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1675435728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1675435724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1698099783
 GameObject:
   m_ObjectHideFlags: 0
@@ -6207,6 +6467,7 @@ GameObject:
   - component: {fileID: 1748468230}
   - component: {fileID: 1748468229}
   - component: {fileID: 1748468231}
+  - component: {fileID: 1748468232}
   m_Layer: 0
   m_Name: Square (1)
   m_TagString: SolidWall
@@ -6334,6 +6595,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &1748468232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1748468228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &1761275886
 GameObject:
   m_ObjectHideFlags: 0
@@ -6778,6 +7051,7 @@ GameObject:
   - component: {fileID: 1972981126}
   - component: {fileID: 1972981125}
   - component: {fileID: 1972981124}
+  - component: {fileID: 1972981127}
   m_Layer: 0
   m_Name: Square (18)
   m_TagString: SolidWall
@@ -6905,6 +7179,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1972981127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1972981123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &2023322517
 GameObject:
   m_ObjectHideFlags: 0
@@ -7001,7 +7287,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66be81ee783d3ac4fb6885f1eb3d76dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyanEnemy
-  moveSpeed: 3
+  moveSpeed: 2
   knockbackSpeed: 9.5
   knockbackDuration: 0.15
   health: 3
@@ -7310,11 +7596,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 16.64
+      value: 17.29
       objectReference: {fileID: 0}
     - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 15.42
+      value: 18.8
       objectReference: {fileID: 0}
     - target: {fileID: 4540666224232666332, guid: 49f9de2f4c44eaf44b19c21ace123560, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7372,6 +7658,7 @@ GameObject:
   - component: {fileID: 2116653069}
   - component: {fileID: 2116653068}
   - component: {fileID: 2116653070}
+  - component: {fileID: 2116653071}
   m_Layer: 0
   m_Name: Square
   m_TagString: SolidWall
@@ -7499,6 +7786,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &2116653071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2116653067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da41cc201c87148408c32c8a94de8854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParedInvisible
 --- !u!1 &2119638050
 GameObject:
   m_ObjectHideFlags: 0
