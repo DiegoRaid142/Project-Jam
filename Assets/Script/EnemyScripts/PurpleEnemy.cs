@@ -65,4 +65,13 @@ public class PurpleEnemy : MonoBehaviour
             Destroy(gameObject);
         }
     }
+    
+    void OnDestroy()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        if (player != null)
+        {
+            player.GetComponent<Player>().kill++;
+        }
+    }
 }

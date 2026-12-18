@@ -72,12 +72,15 @@ public class CyanEnemy : MonoBehaviour
         if (health <= 0)
         {
             Destroy(gameObject);
-            GameObject jugador = GameObject.FindGameObjectWithTag("Player");
-            if (jugador != null)
-            {
-                jugador.GetComponent<Player>().kill++;
-            }
+        }
+    }
 
+    void OnDestroy()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        if (player != null)
+        {
+            player.GetComponent<Player>().kill++;
         }
     }
 }
