@@ -33,13 +33,4 @@ public class Boss1 : MonoBehaviour
             player.GetComponent<Player>().kill++;
         }
     }
-    
-    void OnDestroy()
-    {
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-        if (player != null)
-        {
-            player.GetComponent<Player>().kill++;
-        }
-    }
 }
