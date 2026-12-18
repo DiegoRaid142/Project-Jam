@@ -10,6 +10,7 @@ public class Player : MonoBehaviour
     [SerializeField] float Gravity;
     [SerializeField] float JumpForce;
     [SerializeField] Rigidbody2D RB2D;
+    [SerializeField] Transform atackArea;
     [Header("Ground Y")]
     [SerializeField] float BlockDown;
     [SerializeField] Vector2 groundCheckset;
@@ -22,15 +23,26 @@ public class Player : MonoBehaviour
     [Header("Data")]
     [SerializeField] public float HP;
     [SerializeField] public int kill;
-   
+    
+
+    int direction_horizontal;
+    int direction_Vertical;
     float JumpStrengh;
     bool IsGrounded;
     Vector2 velocity;
     Vector2 Jump;
+    Vector2 DamageareaLocal;
     float horizontalMove;
     float VerticalMove;
-
+    Animator animator;
   
+    void Awake()
+    {
+        direction_Vertical = 0;
+        direction_horizontal = 1;
+        animator = GetComponent<Animator>();
+        DamageareaLocal = atackArea.localPosition;
+    }
 
     void Update()
     {
@@ -68,7 +80,7 @@ public class Player : MonoBehaviour
             velocity.y = 0;
         }
     }
-
+    
     void MoveInputs(InputAction.CallbackContext ctx)
     {
         var moveVector = ctx.ReadValue<Vector2>();
@@ -81,7 +93,13 @@ public class Player : MonoBehaviour
         {
             horizontalMove = -1;
         }
+
+        var Areaatack = atackArea.localPosition;
+        Areaatack.x = direction_horizontal * DamageareaLocal.x;
+        atackArea.localPosition = Areaatack;
+
     }
+
 
     void Movement()
     {
@@ -119,19 +137,6 @@ public class Player : MonoBehaviour
     { Vector2 Position = transform.position;
         Position += velocity * Time.deltaTime;
 
-        //  if (transform.position.y >= BlockDown)
-        //  {
-        //   Position.y = BlockDown;
-        //   Position = 0.0f;
-        //   //   IsGrounded = true;
-        //  }
-        //   else
-        //   {
-        //     Position != BlockDown;
-        //      IsGrounded = false;
-        //    }
-
-
         transform.position = Position;
     }
 
@@ -152,8 +157,6 @@ public class Player : MonoBehaviour
             RB2D.position + groundCheckset,
             groundCheckSize);
         
-
-
     }
 
     
