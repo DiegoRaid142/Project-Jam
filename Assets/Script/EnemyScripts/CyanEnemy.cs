@@ -74,6 +74,14 @@ public class CyanEnemy : MonoBehaviour
             Destroy(gameObject);
         }
     }
+    
+    public void ApplyKnockback(Vector2 sourcePosition)
+    {
+        // Calcula la dirección opuesta desde el jugador hacia el enemigo
+        knockbackDirection = ((Vector2)transform.position - sourcePosition).normalized;
+        knockbackTimer = knockbackDuration;
+    }
+
 
     void OnDestroy()
     {

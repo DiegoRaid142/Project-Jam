@@ -2,20 +2,24 @@ using UnityEngine;
 
 public class AttackZone : MonoBehaviour
 {
-    public float damage = 1f;
-
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // Verifica si lo que tocó tiene el Tag "Enemy"
-        if (collision.CompareTag("Enemy"))
+        // 1. Si es el enemigo Cían: le hace daño Y lo hace rebotar
+        if (collision.TryGetComponent<CyanEnemy>(out var CyanEnemy))
         {
-            // Busca el script del enemigo y le aplica daño
-            // Cambia "EnemyScript" por el nombre real de tu script de enemigo
-            var enemy = collision.GetComponent<CyanEnemy>(); 
-            if (enemy != null)
-            {
-                enemy.TakeDamage();
-            }
+            CyanEnemy.TakeDamage();
+            // transform.parent.position es la posición del Player (el padre de la zona)
+            CyanEnemy.ApplyKnockback(transform.parent.position);
+        }
+        // 2. Si es el enemigo que dispara (cambia "ShooterEnemy" por el nombre real de tu script)
+        else if (collision.TryGetComponent<PurpleEnemy>(out var PurpleEnemy))
+        {
+            PurpleEnemy.TakeDamage();
+        }
+        // 3. Si es la barricada (cambia "BarricadeEnemy" por el nombre real de tu script)
+        else if (collision.TryGetComponent<Boss1>(out var Boss1))
+        {
+            Boss1.TakeDamage();
         }
     }
 }
