@@ -61,6 +61,7 @@ public class CyanEnemy : MonoBehaviour
         {
             knockbackDirection = -lastDirection; // Invierte la dirección en la que se estaba moviendo.
             knockbackTimer = knockbackDuration; // Activa el tiempo de retroceso.
+            health -= 1;
         }
     }
     
@@ -71,6 +72,12 @@ public class CyanEnemy : MonoBehaviour
         if (health <= 0)
         {
             Destroy(gameObject);
+            GameObject jugador = GameObject.FindGameObjectWithTag("Player");
+            if (jugador != null)
+            {
+                jugador.GetComponent<Player>().kill++;
+            }
+
         }
     }
 }
