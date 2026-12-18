@@ -7,12 +7,12 @@ public class CyanEnemy : MonoBehaviour
     public float knockbackDuration = 0.15f; // El tiempo que dura el retroceso antes de que el espectro vuelva a moverse
     public float health = 3; //Cantidad de vida del enemigo cían
 
-    private Transform player; // Guardar la posición del jugador
-    private Rigidbody2D rb; // Guardar el Rigidbody2D del enemigo
+    Transform player; // Guardar la posición del jugador
+    Rigidbody2D rb; // Guardar el Rigidbody2D del enemigo
 
-    private Vector2 lastDirection; // Esto es para que el enemigo recuerda hacia donde se movía antes de chocar
-    private Vector2 knockbackDirection; // Direccion contraria a la que se mueve el enemigo
-    private float knockbackTimer; // Controla cuánto tiempo queda de retroceso, aunque me enredo solo con tantas cosas.
+    Vector2 lastDirection; // Esto es para que el enemigo recuerda hacia donde se movía antes de chocar
+    Vector2 knockbackDirection; // Direccion contraria a la que se mueve el enemigo
+    float knockbackTimer; // Controla cuánto tiempo queda de retroceso, aunque me enredo solo con tantas cosas.
 
     void Start()
     {

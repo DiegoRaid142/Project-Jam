@@ -1,7 +1,10 @@
+using System.Diagnostics;
 using System.Security.Cryptography;
 using System.Threading;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
+using static Player;
 
 public class Player : MonoBehaviour
 {
@@ -23,7 +26,10 @@ public class Player : MonoBehaviour
     [Header("Data")]
     [SerializeField] public float HP;
     [SerializeField] public int kill;
+ 
     
+   
+
 
     int direction_horizontal;
     int direction_Vertical;
@@ -133,6 +139,8 @@ public class Player : MonoBehaviour
 
     }
 
+     
+
     void UpdatePosition()
     { Vector2 Position = transform.position;
         Position += velocity * Time.deltaTime;
@@ -158,7 +166,5 @@ public class Player : MonoBehaviour
             groundCheckSize);
         
     }
-
-    
+   
 }
-
